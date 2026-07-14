@@ -1,0 +1,8 @@
+PORT SCAN REPORT
+Target: 127.0.0.1
+IP Address: 127.0.0.1
+
+Port 135 OPEN (epmap)
+Port 445 OPEN (microsoft-ds)
+Port 903 OPEN (Unknown)
+Port 913 OPEN (Unknown)

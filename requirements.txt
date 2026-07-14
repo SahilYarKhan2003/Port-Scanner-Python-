@@ -1,0 +1,8 @@
+# No external Python packages are required.
+
+# Python Version
+Python 3.x
+
+# Standard Python Libraries Used
+socket
+datetime
