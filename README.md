@@ -55,14 +55,3 @@ When an open port is detected, the application displays the port number and atte
 - Datetime Module
 - TCP/IP Networking
 
-## Project Structure
-
-
-Port Scanner (Python)/
-│
-├── Screenshots/
-├── port_scanner.py
-├── scan_report.txt
-├── Task1_Port_Scanner_Documentation.pdf
-├── README.md
-└── requirements.txt
